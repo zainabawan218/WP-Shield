@@ -1,0 +1,8 @@
+
+Flask
+Flask-SQLAlchemy
+Werkzeug
+requests
+beautifulsoup4
+packaging
+reportlab
